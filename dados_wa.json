@@ -1,0 +1,163 @@
+{
+  "channel": "wa",
+  "data": {
+    "totEnc": 32164,
+    "totSat": 6775,
+    "totIns": 2342,
+    "totNR": 19094,
+    "totIni": 0,
+    "totEC": 100,
+    "csat": 74,
+    "totalResp": 9117,
+    "agList": [
+      {
+        "name": "Carolina Bianchini de Oliveira",
+        "conv": 7201,
+        "sat": 1788,
+        "ins": 552,
+        "nr": 4793,
+        "resp": 2340,
+        "csat": 76
+      },
+      {
+        "name": "Daniel Scholz",
+        "conv": 5520,
+        "sat": 1135,
+        "ins": 461,
+        "nr": 3822,
+        "resp": 1596,
+        "csat": 71
+      },
+      {
+        "name": "Danielly dos Santos Lima",
+        "conv": 3543,
+        "sat": 948,
+        "ins": 262,
+        "nr": 2273,
+        "resp": 1210,
+        "csat": 78
+      },
+      {
+        "name": "Julia de França",
+        "conv": 3329,
+        "sat": 518,
+        "ins": 406,
+        "nr": 2359,
+        "resp": 924,
+        "csat": 56
+      },
+      {
+        "name": "Danillo melli Santiago Alencar",
+        "conv": 2257,
+        "sat": 651,
+        "ins": 158,
+        "nr": 1417,
+        "resp": 809,
+        "csat": 80
+      },
+      {
+        "name": "Eyshylla samia",
+        "conv": 2119,
+        "sat": 538,
+        "ins": 167,
+        "nr": 1390,
+        "resp": 705,
+        "csat": 76
+      },
+      {
+        "name": "Gabriel barros",
+        "conv": 1849,
+        "sat": 508,
+        "ins": 126,
+        "nr": 1203,
+        "resp": 634,
+        "csat": 80
+      },
+      {
+        "name": "júlia christina de lima silva",
+        "conv": 693,
+        "sat": 205,
+        "ins": 51,
+        "nr": 426,
+        "resp": 256,
+        "csat": 80
+      },
+      {
+        "name": "João Cordeiro",
+        "conv": 584,
+        "sat": 110,
+        "ins": 47,
+        "nr": 411,
+        "resp": 157,
+        "csat": 70
+      },
+      {
+        "name": "Ana Carolina Cipriano",
+        "conv": 523,
+        "sat": 164,
+        "ins": 38,
+        "nr": 314,
+        "resp": 202,
+        "csat": 81
+      },
+      {
+        "name": "David Guimarães Chagas",
+        "conv": 338,
+        "sat": 26,
+        "ins": 18,
+        "nr": 288,
+        "resp": 44,
+        "csat": 59
+      },
+      {
+        "name": "Vinicius Pimentel",
+        "conv": 247,
+        "sat": 47,
+        "ins": 41,
+        "nr": 159,
+        "resp": 88,
+        "csat": 53
+      },
+      {
+        "name": "Carlos Eduardo Dantas de Macedo",
+        "conv": 211,
+        "sat": 81,
+        "ins": 6,
+        "nr": 117,
+        "resp": 87,
+        "csat": 93
+      },
+      {
+        "name": "Paulo Gustavo",
+        "conv": 105,
+        "sat": 33,
+        "ins": 8,
+        "nr": 61,
+        "resp": 41,
+        "csat": 80
+      },
+      {
+        "name": "Ketellyn vitória ramiro mendes",
+        "conv": 84,
+        "sat": 22,
+        "ins": 1,
+        "nr": 60,
+        "resp": 23,
+        "csat": 96
+      },
+      {
+        "name": "Matheus Rossi",
+        "conv": 2,
+        "sat": 1,
+        "ins": 0,
+        "nr": 1,
+        "resp": 1,
+        "csat": 100
+      }
+    ],
+    "period": "01/01/2026 → 04/03/2026 · 32.264 registros",
+    "minDate": "2026-01-01T03:00:00.000Z",
+    "maxDate": "2026-03-04T03:00:00.000Z"
+  },
+  "savedAt": "2026-03-05T16:57:38.524Z"
+}

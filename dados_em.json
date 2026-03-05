@@ -1,0 +1,214 @@
+{
+  "channel": "em",
+  "data": {
+    "agList": [
+      {
+        "name": "Paulo Gustavo",
+        "tickets": 13397,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Matheus Rossi",
+        "tickets": 11207,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "júlia christina de lima silva",
+        "tickets": 5971,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Ana Carolina Cipriano",
+        "tickets": 5035,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Gabriel Nogueira",
+        "tickets": 3681,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Carlos Eduardo Dantas de Macedo",
+        "tickets": 249,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Gabriel barros",
+        "tickets": 178,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Danielly dos Santos Lima",
+        "tickets": 174,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "João Cordeiro",
+        "tickets": 107,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Carolina Bianchini de Oliveira",
+        "tickets": 82,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Leonardo Hanry",
+        "tickets": 82,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Anderson Pontes",
+        "tickets": 75,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Daniel Scholz",
+        "tickets": 71,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Vinicius Pimentel",
+        "tickets": 35,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Milena Ramires Bechara Aguiar",
+        "tickets": 34,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "David Guimarães Chagas",
+        "tickets": 33,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Guilherme Silva",
+        "tickets": 18,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Ingrid Oliveira",
+        "tickets": 11,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Guilherme de Souza Belo Coroa",
+        "tickets": 10,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Tamiris Rodrigues",
+        "tickets": 8,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Isaque Souza",
+        "tickets": 6,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "sac5@academiagavioes.com.br",
+        "tickets": 3,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Enzo Francisquetto",
+        "tickets": 3,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Julia de França",
+        "tickets": 3,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Victor Lyra Venancio de Souza",
+        "tickets": 2,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Caio Marques Nascimento",
+        "tickets": 2,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Christine Santana Lima",
+        "tickets": 2,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "tamirisrdg0@gmail.com",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Leticia Santos Claudio",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Academia Gaviões -",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Marinella Silvestre",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Lucas Felipe Guerra Goulart da Silva",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      },
+      {
+        "name": "Academia Gaviões - SAC",
+        "tickets": 1,
+        "tma": null,
+        "tmaN": 0
+      }
+    ],
+    "totTkts": 40485,
+    "agCount": 33,
+    "tmaMed": null,
+    "dayAvg": null,
+    "days": 0,
+    "period": "16/11/2021 → 04/03/2026 · 40.485 tickets",
+    "minDate": "2021-11-16T09:41:00.000Z",
+    "maxDate": "2026-03-05T02:34:00.000Z"
+  },
+  "savedAt": "2026-03-05T18:00:37.700Z"
+}
